@@ -1,0 +1,5 @@
+{
+  "name": "C&T Empréstimos",
+  "description": "Gerenciamento inteligente de empréstimos com análise de risco e geração de contratos via Gemini.",
+  "requestFramePermissions": []
+}
